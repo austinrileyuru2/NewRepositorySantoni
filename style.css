@@ -1,0 +1,149 @@
+/* NAVBAR */
+.navbar-nav .nav-link{
+    color:rgb(0, 0, 0);
+    transition:0.3;
+    font: size 1.1rem;
+}
+
+.navbar-nav .nav-link:hover{
+    color:s#000000;
+    text-decoration: underline;
+}
+
+
+section [class="container"]{
+    padding:4rem 2rem;
+}
+
+
+.Santoni-profile-img {
+  width: 500px;
+  height: auto;
+  border: 4px solid white;
+  display: block;
+  margin: 0 auto;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+#hero-section {
+  padding: 100px 0;
+  background-color: #2b57ff;
+  color: white;
+  text-align: center;
+}
+
+section:not(:first-of-type) {
+  text-align: center;
+}
+
+section.services i {
+  font-size: 2rem;
+  margin: 1rem auto 0;
+  border: 2px solid #000000;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ff9100;
+}
+
+section .card {
+  border: 2px solid #000000;
+  box-shadow: 4px 4px #000000;
+  transition: all 0.4s;
+    max-width: 22rem;
+  margin-inline: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  section.about .container {
+    width: 75%;
+  }
+}
+
+section:nth-child(2n) {
+  background-color: rgb(39, 89, 255);
+}
+
+h1 {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 15vw;
+    color: rgb(255, 255, 255);
+    top: 50%;
+    left: 50%;
+}
+
+h2 {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 15vw;
+    color: rgb(0, 0, 0);
+    top: 50%;
+    left: 50%;
+}
+
+p {
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    font-style: italic;
+}
+
+h5 {
+  font-weight: 100;
+}
+
+button {
+     font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    color: white;
+}
+
+section.projects .card {
+  max-width: 30rem;
+  text-align: left;
+}
+
+.btn-outline-dark {
+  border: 2px solid #000000;
+  box-shadow: 4px 4px #000000;
+  transition: all 0.4s;
+}
+
+.btn-outline-dark:hover {
+  box-shadow: 4px 4px #f5a841;
+}
+
+section.testimonials .container {
+  width: 75%;
+}
+
+section.contact .social-media a {
+  padding: 0 0.5rem;
+  font-size: 1.3rem;
+}
+a {
+  color: #000000;
+  text-decoration: none;
+  transition: all .3s;
+}
+a:not(.btn):hover {
+  color: #f5a841;
+}
+
+.navbar-nav .nav-link {
+  transition: all 0.5s;
+}
+.navbar-nav .nav-link:hover {
+  color: #f5a841;
+}
